@@ -49,7 +49,7 @@ jobs:
         run: find . -name '*.puml' -exec java -jar plantuml.jar -tpng -o . {} +
 
       - name: Build with Jekyll
-        run: bundle exec jekyll build --baseurl $BASE_PATH
+        run: bundle exec jekyll build --baseurl "$BASE_PATH"
         env:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
           JEKYLL_ENV: production
