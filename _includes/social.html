@@ -80,6 +80,15 @@
         </a>{{ -}}
     </li>
     {%- endif -%}
+    {%- if site.alamy_username -%}
+    <li>{{ -}}
+        Alamy: {{ -}}
+        <a itemprop="sameAs" target="_blank" rel="noopener" {{ -}}
+           href="https://www.alamy.com/stock-photo/?pseudoid={{ site.alamy_username| escape }}">{{ -}}
+            {{ site.alamy_username | escape -}}
+        </a>{{ -}}
+    </li>
+    {%- endif -%}
     {%- if site.sessionize_username -%}
     <li>{{ -}}
         Sessionize: {{ -}}
