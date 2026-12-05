@@ -80,6 +80,15 @@
         </a>{{ -}}
     </li>
     {%- endif -%}
+    {%- if site.sessionize_username -%}
+    <li>{{ -}}
+        Sessionize: {{ -}}
+        <a itemprop="sameAs" target="_blank" rel="noopener" {{ -}}
+           href="https://sessionize.com/{{ site.sessionize_username| escape }}">{{ -}}
+            {{ site.sessionize_username | escape -}}
+        </a>{{ -}}
+    </li>
+    {%- endif -%}
     {%- if site.lego_ideas_username -%}
     <li>{{ -}}
         Lego Ideas: {{ -}}
